@@ -103,7 +103,6 @@ class _Ejercicio13 extends State<Ejercicio13> {
         ),
       )),
       Spacer(),
-
       ]);
     } else if (estadoJuego == 1) {
       //modo normal, el juego en activo:
